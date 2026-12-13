@@ -25,7 +25,7 @@ Examples are in [examples](examples). They are documentation and are not loaded 
 | Field | Values |
 | --- | --- |
 | `schema_version` | `1` |
-| `event.type` | `rewardscroll:` + `entity_killed`, `player_death`, `item_crafted`, `item_pickup`, `item_fished`, `block_mined`, `advancement`, `biome_entered`, `dimension_changed`, `interaction`, or any custom id |
+| `event.type` | `rewardscroll:` + `entity_killed`, `player_death`, `item_crafted`, `item_pickup`, `item_fished`, `block_mined`, `biome_entered`, `dimension_changed`, `interaction`, or any custom id |
 | `event` target | `entity`, `item`, `block`, `advancement`, `biome`, `dimension`, `quest` or `target`. A `#` prefix matches a tag |
 | `conditions` | `all`, `any`, `not`, or `type`: `occurrence_count` (`equals`, `min`, `every`; `scope` player, party, world, server; `subject` actor, last_attacker, killer, victim), `dimension`, `biome`, `time`, `target_tag`, `weapon`, `player_level`, `advancement`, `prior_event`, `world_flag`, `singleplayer`, `game_mode`, `metadata` |
 | `recipients.type` | `event_subject` (default), `last_attacker`, `killer`, `top_damage`, `contributors` (`min_damage`), `radius`, `nearest` (`count`), `team`, `party` (vanilla team), `player` (`uuid`/`uuids`), `all_online` |
