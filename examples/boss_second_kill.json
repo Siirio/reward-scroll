@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "example:netherite_boss_defeat_2nd_time",
+  "event": { "type": "rewardscroll:entity_killed", "entity": "cataclysm:netherite_monstrosity" },
+  "conditions": { "all": [ { "type": "rewardscroll:occurrence_count", "scope": "player", "subject": "last_attacker", "equals": 2 } ] },
+  "recipients": { "type": "rewardscroll:last_attacker" },
+  "distribution": { "type": "rewardscroll:per_player" },
+  "repeat": { "type": "rewardscroll:once", "scope": "player" },
+  "delivery": { "type": "rewardscroll:papyrus_queue" },
+  "rewards": [
+    { "type": "rewardscroll:item", "item": "minecraft:diamond", "count": 64 },
+    { "type": "rewardscroll:item", "item": "minecraft:netherite_ingot", "count": 3 },
+    { "type": "rewardscroll:item", "item": "minecraft:enchanted_golden_apple", "count": 2, "chance": 0.25 }
+  ],
+  "loot": { "mode": "replace_all" }
+}

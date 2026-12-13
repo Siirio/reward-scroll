@@ -1,0 +1,15 @@
+{
+  "rewardscroll.title": "Rewards",
+  "rewardscroll.no_space": "Not enough inventory space",
+  "rewardscroll.storage_unavailable": "Reward storage is unavailable. Your rewards are retained.",
+  "rewardscroll.crystal.random": "Random reward. Click to open.",
+  "rewardscroll.crystal.choice": "Choose %s rewards. Click to open.",
+  "rewardscroll.progress": "Selected %s of %s",
+  "rewardscroll.contains": "Contains:",
+  "rewardscroll.action.xp": "%s experience points",
+  "rewardscroll.action.effect": "Effect: %s",
+  "rewardscroll.action.command": "Special reward",
+  "rewardscroll.action.advancement": "Advancement: %s",
+  "rewardscroll.action.message": "Message",
+  "rewardscroll.action.attribute": "Attribute: %s"
+}

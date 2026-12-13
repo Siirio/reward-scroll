@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "event": { "type": "rewardscroll:advancement", "advancement": "minecraft:end/kill_dragon" },
+  "repeat": { "type": "rewardscroll:once" },
+  "groups": [
+    {
+      "type": "rewardscroll:random",
+      "rolls": 2,
+      "replacement": false,
+      "pool": [
+        { "id": "diamonds", "weight": 10, "rewards": [ { "type": "rewardscroll:item", "item": "minecraft:diamond", "count": 8 } ] },
+        { "id": "gold", "weight": 5, "rewards": [ { "type": "rewardscroll:item", "item": "minecraft:gold_ingot", "count": 16 } ] },
+        { "id": "netherite", "weight": 1, "rewards": [ { "type": "rewardscroll:item", "item": "minecraft:netherite_ingot", "count": 1 } ] }
+      ]
+    },
+    {
+      "type": "rewardscroll:choice",
+      "choose_count": 2,
+      "options": [
+        { "id": "diamond", "rewards": [ { "type": "rewardscroll:item", "item": "minecraft:diamond", "count": 8 } ] },
+        { "id": "apple", "rewards": [ { "type": "rewardscroll:item", "item": "minecraft:golden_apple", "count": 4 } ] },
+        { "id": "iron", "rewards": [ { "type": "rewardscroll:item", "item": "minecraft:iron_ingot", "count": 32 } ] }
+      ]
+    }
+  ]
+}

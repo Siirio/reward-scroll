@@ -1,0 +1,15 @@
+{
+  "rewardscroll.title": "Награды",
+  "rewardscroll.no_space": "Недостаточно места в инвентаре",
+  "rewardscroll.storage_unavailable": "Хранилище наград недоступно. Ваши награды сохранены.",
+  "rewardscroll.crystal.random": "Случайная награда. Нажмите, чтобы открыть.",
+  "rewardscroll.crystal.choice": "Выберите наград: %s. Нажмите, чтобы открыть.",
+  "rewardscroll.progress": "Выбрано %s из %s",
+  "rewardscroll.contains": "Содержит:",
+  "rewardscroll.action.xp": "Очки опыта: %s",
+  "rewardscroll.action.effect": "Эффект: %s",
+  "rewardscroll.action.command": "Особая награда",
+  "rewardscroll.action.advancement": "Достижение: %s",
+  "rewardscroll.action.message": "Сообщение",
+  "rewardscroll.action.attribute": "Атрибут: %s"
+}

@@ -1,0 +1,24 @@
+plugins { id 'java'; id 'net.minecraftforge.gradle' version '6.0.54' }
+version = '1.0.0'
+group = 'dev.rewardscroll'
+base { archivesName = 'rewardscroll' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+minecraft { mappings channel: 'official', version: '1.20.1' }
+repositories {
+    mavenCentral()
+    maven { url = 'https://maven.terraformersmc.com/' }
+}
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.4.10'
+    // EMI is optional at runtime. The client plugin only reserves the panel area.
+    compileOnly 'dev.emi:emi-forge:1.1.24+1.20.1'
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+jar {
+    from(projectDir) {
+        include 'COPYING', 'COPYING.LESSER'
+        into 'META-INF'
+    }
+    finalizedBy 'reobfJar'
+}
+tasks.withType(Test).configureEach { enabled = false }
